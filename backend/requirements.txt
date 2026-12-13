@@ -1,0 +1,17 @@
+fastapi==0.167.0
+uvicorn==0.56.0
+sqlalchemy==2.1.10
+psycopg2-binary==2.9.13
+pymongo==4.20.3
+pydantic==2.14.4
+python-dotenv==1.2.4
+yfinance==1.8.0
+pandas==3.1.2
+numpy==2.5.5
+requests==2.34.2
+pydantic-settings==2.16.4
+beautifulsoup4==4.15.0
+apscheduler==3.11.3
+vaderSentiment==3.3.2
+feedparser==6.0.14
+nsepython==2.101
